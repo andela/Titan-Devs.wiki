@@ -134,23 +134,24 @@ Example
 
 The description of the PR should contain the following headings and corresponding content in Markdown format.
 
-``` #### What does this PR do?
+``` 
+#### What does this PR do?
 #### Description of Task to be completed?
 #### How should this be manually tested?
 #### Any background context you want to provide?
 #### What are the relevant pivotal tracker stories?
 #### Screenshots (if appropriate)
 #### Questions:
+```
 
-***
 ### Repos Readme 
 ***
 
-## Repo Name [codeclimate badge] [testing badge] [travis badge] [code coverage badge] [hound ci badge]
+#### Repo Name [codeclimate badge] [testing badge] [travis badge] [code coverage badge] [hound ci badge]
 
 1 sentence tag line
 
-# Description
+#### Description
 
 3-5 sentences describing the code and what it's purpose is
 
@@ -158,30 +159,30 @@ The description of the PR should contain the following headings and correspondin
 
 List of endpoints exposed by the service
 
-## Code style
+#### Code style
 
 The code style used for this project 
 
-## Setup
+#### Setup
 
 Step by step instructions on how to get the code setup locally. This may include:
 
-### Dependencies
+#### Dependencies
 
 List of libraries, tools, etc needed (e.g. yarn, node.js, python, etc)
 
-### Getting Started
+#### Getting Started
 
 List of steps to get started (e.g. clone repo, submodule, .env file, etc)
 
-## Testing
+#### Testing
 
 Step by step instructions on how to run the tests so that the developer can be sure they've set up the code correctly
 
-## Contribute
+#### Contribute
 
 Any instructions needed to help others contribute to this repository
 
-## Deployment
+#### Deployment
 
 Step by step instructions so that the developer can understand how code gets updated
