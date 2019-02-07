@@ -1,6 +1,6 @@
 ### Table of Contents
 ***
-1. [Branch Naming](https://github.com/andela/Titan-Devs/wiki/branching_name)
+1. [Branch Naming](https://github.com/andela/Titan-Devs/wiki/Branch-Naming)
 2. [Commit Message](#commit-message)
     1. [Detailed Commits](#detailed-commit)
         1. [Message Header](#message-header)
