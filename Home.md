@@ -1,4 +1,4 @@
-### Table of Content
+### Table of Contents
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
