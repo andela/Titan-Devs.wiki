@@ -2,7 +2,7 @@
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
-    1. [detailed](#detailed-commits)
+    1. [Detailed Commits](Detailed Commits)
         1. [Message Header](#message-header)
         2. [Message Body](#message-body)
         3. [Message Footer](#message-footer)
@@ -36,7 +36,8 @@ Branches created should be named using the following format:
 ft-resources-rest-endpoints-111504508
 ```
 
-### Commit Message
+### Commit Messages
+## Detailed Commit
 ***
 A detailed commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
 
