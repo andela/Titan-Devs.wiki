@@ -2,10 +2,12 @@
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
-    1. [Message Header](#message-header)
-    2. [Message Body](#message-body)
-    3. [Message Footer](#message-footer)
-    4. [Message Example](#message-example)
+    1. Detailed commits
+        1. [Message Header](#message-header)
+        2. [Message Body](#message-body)
+        3. [Message Footer](#message-footer)
+        4. [Message Example](#message-example)
+    2. Atomic commits
 3. [Pull Request](#pull-request)
 4. [Pivotal Tracker Story](#pivotal-tracker-story)
 5. [Repo Readme](#repo-readme)
@@ -36,7 +38,7 @@ ft-resources-rest-endpoints-111504508
 
 ### Commit Message
 ***
-A commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
+A detailed commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
 
 Any line of the commit message cannot be longer than **100 characters!** This allows the message to be easier to read on github as well as in various git tools.
 ```
@@ -98,6 +100,25 @@ feat(kafka): implement exactly once delivery
 [Delivers #130635935]
 ```
 ***
+### Atomic Commits
+
+Atomic commits should be made with the format:
+
+```
+[story-type #[pivotal-tracker-id]] Description of task that has been implemented.
+```
+
+`story-type` - Indicates the context of the branch. Should be one of:
+
+- Feature
+- Bug
+- Chore
+
+**Example**
+
+```
+[Feature #111504652] Add status code assertion in tests
+```
 ### Structure of Pull Request(PR)
 ### PR Naming:
 The PR title should be named using the following format:
