@@ -10,6 +10,9 @@
     2. [Atomic Commits](#atomic-commit)
 3. [Pull Request](#pull-request)
 4. [Pivotal Tracker Story](#pivotal-tracker-story)
+    1. [Feature Story](#feature)
+    2. [Bug Story](#bug)
+    3. [Chore Story](#chore)
 5. [Repo Readme](https://github.com/andela/Titan-Devs/wiki/Repos-Readme)
 
 ### Structure of Pull Request(PR)
