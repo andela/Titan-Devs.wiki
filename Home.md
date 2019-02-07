@@ -29,3 +29,5 @@ Branches created should be named using the following format:
 ```
 ft-resources-rest-endpoints-111504508
 ```
+
+### Commit Message
