@@ -2,6 +2,10 @@
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
+    1. [Message Header](#message-header)
+    2. [Message Body](#message-body)
+    3. [Message Footer](#message-footer)
+    4. [Message Example](#message-example)
 3. [Pull Request](#pull-request)
 4. [Pivotal Tracker Story](#pivotal-tracker-story)
 5. [Repo Readme](#repo-readme)
