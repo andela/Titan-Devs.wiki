@@ -147,7 +147,7 @@ The description of the PR should contain the following headings and correspondin
 ### Repos Readme 
 ***
 
-#### Repo Name [codeclimate badge] [testing badge] [travis badge] [code coverage badge] [hound ci badge]
+Repo Name [codeclimate badge] [testing badge] [travis badge] [code coverage badge] [hound ci badge]
 
 1 sentence tag line
 
@@ -155,7 +155,7 @@ The description of the PR should contain the following headings and correspondin
 
 3-5 sentences describing the code and what it's purpose is
 
-## Documentation
+#### Documentation
 
 List of endpoints exposed by the service
 
