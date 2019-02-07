@@ -2,12 +2,12 @@
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
-    1. [Detailed Commits](#Detailed Commits)
+    1. [Detailed Commits](#detailed-commit)
         1. [Message Header](#message-header)
         2. [Message Body](#message-body)
         3. [Message Footer](#message-footer)
         4. [Message Example](#message-example)
-    2. Atomic commits
+    2. [Atomic Commits](#atomic-commit)
 3. [Pull Request](#pull-request)
 4. [Pivotal Tracker Story](#pivotal-tracker-story)
 5. [Repo Readme](#repo-readme)
@@ -37,7 +37,7 @@ ft-resources-rest-endpoints-111504508
 ```
 
 ### Commit Messages
-## Detailed Commit
+#### Detailed Commit
 ***
 A detailed commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
 
@@ -101,7 +101,7 @@ feat(kafka): implement exactly once delivery
 [Delivers #130635935]
 ```
 ***
-### Atomic Commits
+#### Atomic Commit
 
 Atomic commits should be made with the format:
 
