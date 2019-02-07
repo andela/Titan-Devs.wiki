@@ -53,7 +53,7 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
 
 #### Message Header
 ***
-The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
+The message header is a single line that contains a succinct description of the change containing a **type**, an optional **scope** and a **subject**.
 
 #####`<type>`
 This describes the kind of change that this commit is providing.
@@ -142,3 +142,45 @@ The description of the PR should contain the following headings and correspondin
 #### Screenshots (if appropriate)
 #### Questions:
 
+
+### Repos Readme 
+
+## Repo Name [codeclimate badge] [testing badge] [travis badge] [code coverage badge] [hound ci badge]
+
+1 sentence tag line
+
+# Description
+
+3-5 sentences describing the code and what it's purpose is
+
+## Documentation
+
+List of endpoints exposed by the service
+
+## Code style
+
+The code style used for this project 
+
+## Setup
+
+Step by step instructions on how to get the code setup locally. This may include:
+
+### Dependencies
+
+List of libraries, tools, etc needed (e.g. yarn, node.js, python, etc)
+
+### Getting Started
+
+List of steps to get started (e.g. clone repo, submodule, .env file, etc)
+
+## Testing
+
+Step by step instructions on how to run the tests so that the developer can be sure they've set up the code correctly
+
+## Contribute
+
+Any instructions needed to help others contribute to this repository
+
+## Deployment
+
+Step by step instructions so that the developer can understand how code gets updated
