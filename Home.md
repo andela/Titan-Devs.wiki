@@ -10,7 +10,7 @@
     2. [Atomic Commits](#atomic-commit)
 3. [Pull Request](#pull-request)
 4. [Pivotal Tracker Story](#pivotal-tracker-story)
-5. [Repo Readme](#repo-readme)
+5. [Repo Readme](https://github.com/andela/Titan-Devs/wiki/Repos-Readme)
 
 ### Commit Messages
 #### Detailed Commit
