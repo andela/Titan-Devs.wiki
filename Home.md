@@ -14,5 +14,3 @@
     2. [Bug Story](#bug)
     3. [Chore Story](#chore)
 5. [Repo Readme](https://github.com/andela/Titan-Devs/wiki/Repos-Readme)
-### Credit
-- [Andela Team](https://andela.com)
