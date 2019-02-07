@@ -2,7 +2,7 @@
 ***
 1. [Branch Naming](#branch-naming)
 2. [Commit Message](#commit-message)
-    1. [Detailed Commits](Detailed Commits)
+    1. [Detailed Commits](#Detailed Commits)
         1. [Message Header](#message-header)
         2. [Message Body](#message-body)
         3. [Message Footer](#message-footer)
