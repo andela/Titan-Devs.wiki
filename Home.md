@@ -186,3 +186,6 @@ Any instructions needed to help others contribute to this repository
 #### Deployment
 
 Step by step instructions so that the developer can understand how code gets updated
+
+### Credit
+- [Andela Team](https://andela.com)
